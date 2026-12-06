@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jean Canedo Films</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-2 -2 145 142'%3E%3Cg fill='%23ece6da' stroke='%23ece6da' stroke-width='3' stroke-linejoin='round'%3E%3Cpath d='M5 3H75L108 32H35Z'/%3E%3Cpath d='M3 32H35V105H108L138 135H33L3 107Z'/%3E%3Cpath d='M108 57L137 40V98L108 82Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Space+Mono&display=swap" rel="stylesheet">
+<style>
+/* VOICE cartaz de roster de produtora: sóbrio, editorial, preto e creme
+   IDEA a ficha de elenco/roster: foto P&B emoldurada com cantoneiras, etiqueta em mono, nome enorme em caixa-alta
+   PICTURE a foto de set em P&B dentro da moldura de câmera
+   COLOUR preto #0b0b0b, creme #ece6da, cinza quente para textos secundários
+   TYPE Archivo Expanded 800 (títulos) + Archivo (texto) + Space Mono (rótulos)
+   LAYOUT logo e meta no topo, foto emoldurada, nome grande embaixo à esquerda; seções em linhas finas */
+:root{color-scheme:dark;--bg:#0b0b0b;--ink:#ece6da;--mute:#8d887f;--line:#2a2927}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+a:hover,a:focus-visible{opacity:.6;outline:none}
+.w{max-width:1180px;margin:0 auto;padding:0 max(5vw,20px)}
+.disp{font-weight:800;font-stretch:125%;text-transform:uppercase;line-height:.9;letter-spacing:-.01em}
+.mono{font-family:"Space Mono",ui-monospace,monospace;font-size:12px;line-height:1.4;text-transform:uppercase;letter-spacing:.12em}
+.mark{display:block;color:var(--ink)}
+.tag{display:inline-block;padding:6px 10px;border:1px solid var(--ink);background:rgba(11,11,11,.82)}
+.talk{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border:1px solid var(--ink);transition:background .2s,color .2s}
+.talk:hover,.talk:focus-visible{background:var(--ink);color:var(--bg);opacity:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="logo" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M5 3H75L108 32H35Z"/><path d="M3 32H35V105H108L138 135H33L3 107Z"/><path d="M108 57L137 40V98L108 82Z"/></g></defs></svg>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mark{width:24px;height:24px}
+.brand .disp{font-size:15px;line-height:1;font-weight:300}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px}
+.links .talk{min-height:34px;padding:0 14px}
+</style>
+<nav><div class="w">
+  <a class="brand" href="#topo"><svg class="mark" viewBox="-2 -2 145 142" aria-hidden="true"><use href="#logo"/></svg><span class="disp">Jean Canedo Films</span></a>
+  <div class="links mono"><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#frames">Frames</a><a href="#contato">Contato</a><a class="talk" href="https://wa.me/5544991319190?text=Ol%C3%A1%20Jean%2C%20vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20projeto.">Vamos conversar</a></div>
+</div></nav>
+
+<style>
+.hero{padding-block:clamp(28px,4vw,48px) clamp(48px,6vw,80px)}
+.h-top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px}
+.h-top .mark{width:30px;height:30px}
+.shot{position:relative;aspect-ratio:16/9;max-height:62svh;width:100%;overflow:hidden;background:#000}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:50% 57%;display:block;filter:grayscale(1) contrast(1.08)}
+.shot i{position:absolute;width:22px;height:22px;border:solid var(--ink);z-index:1}
+.shot .a{top:10px;left:10px;border-width:1.5px 0 0 1.5px}.shot .b{top:10px;right:10px;border-width:1.5px 1.5px 0 0}
+.shot .c{bottom:10px;left:10px;border-width:0 0 1.5px 1.5px}.shot .d{bottom:10px;right:10px;border-width:0 1.5px 1.5px 0}
+.shot .tag{position:absolute;left:clamp(16px,3vw,36px);bottom:clamp(16px,3vw,36px);z-index:1}
+.h-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-top:clamp(22px,3vw,34px)}
+.h-foot{display:block}
+.h-foot h1{margin:0;font-weight:300;font-size:clamp(30px,6.1vw,92px);line-height:1}
+.h-r{margin-top:22px;display:flex!important;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 24px;text-align:left!important}
+.h-r{display:grid;justify-items:end;gap:12px;text-align:right}
+.h-r .disp{font-size:clamp(22px,2.6vw,30px);line-height:1}
+.h-r .mono{color:var(--mute)}
+@media(max-width:600px){.h-r{justify-items:start;text-align:left}.shot{aspect-ratio:4/5;max-height:none}.shot img{object-position:50% 45%}}
+</style>
+<header class="hero w" id="topo">
+  <div class="h-top"><svg class="mark" viewBox="-2 -2 145 142" aria-label="Logo Jean Canedo Films"><use href="#logo"/></svg><span class="mono">Portfólio 2026/27 / 01</span></div>
+  <div class="shot">
+    <img src="frames/hero-2.jpg" alt="Jean Canedo operando câmera com monitor Hollyland no set">
+    <i class="a"></i><i class="b"></i><i class="c"></i><i class="d"></i>
+    <span class="tag mono">Diretor de fotografia e produtor</span>
+  </div>
+  <div class="h-foot">
+    <h1 class="disp">Jean Canedo Films</h1>
+    <div class="h-r">
+      <span class="mono">Cinema · estratégia · precisão em cada frame</span>
+      <a class="talk mono" href="https://wa.me/5544991319190?text=Ol%C3%A1%20Jean%2C%20vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20projeto.">Vamos conversar</a>
+    </div>
+  </div>
+</header>
+
+<style>
+section{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:24px 48px;padding-block:clamp(56px,8vw,104px)}
+.lbl{color:var(--mute)}
+.big{margin:0;font-size:clamp(30px,4.6vw,60px);max-width:16ch}
+.big span{color:var(--mute)}
+.txt{color:var(--mute);max-width:56ch;margin:28px 0 0}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 24px;padding:18px 0;border-bottom:1px solid var(--line)}
+.list li:first-child{padding-top:0}
+.list .disp{font-size:clamp(20px,2.6vw,32px);line-height:1}
+.list .mono{color:var(--mute)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.three h3{margin:12px 0 10px;font-size:20px;line-height:1}
+.three p{margin:0;color:var(--mute);font-size:16px}
+.bgsec{position:relative;overflow:hidden}
+.bgsec>.w{position:relative;z-index:1;padding-block:clamp(96px,14vw,180px)}
+.sec-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 80%;filter:grayscale(1) contrast(1.05)}
+.bgsec::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,11,.92) 0%,rgba(11,11,11,.72) 55%,rgba(11,11,11,.55) 100%),linear-gradient(to bottom,#0b0b0b,transparent 22%,transparent 78%,#0b0b0b)}
+.bgsec .lbl,.bgsec .three p{color:#bdb7ac}
+@media(max-width:720px){.row{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="sobre"><div class="w row">
+  <div class="lbl mono">Sobre / 02</div>
+  <div>
+    <p class="big disp">Grandes marcas não são apenas vistas. <span>São percebidas.</span></p>
+    <p class="txt">Produtora audiovisual de Umuarama (PR) com atuação nacional, dirigida por Jean Canedo Gomes, diretor de fotografia formado em Publicidade e em Direção de Fotografia.</p>
+  </div>
+</div></section>
+
+<section id="servicos"><div class="w row">
+  <div class="lbl mono">Serviços / 03</div>
+  <ul class="list">
+    <li><span class="disp">Campanhas publicitárias</span></li>
+    <li><span class="disp">Institucional</span></li>
+    <li><span class="disp">Imobiliário</span></li>
+    <li><span class="disp">Fashion film</span></li>
+    <li><span class="disp">Eventos</span></li>
+    <li><span class="disp">Documentário</span></li>
+    <li><span class="disp">Produção de conteúdo</span></li>
+  </ul>
+</div></section>
+
+<section id="processo" class="bgsec"><img class="sec-bg" src="frames/processo.jpg" alt="" aria-hidden="true"><div class="w row">
+  <div class="lbl mono">Processo / 04</div>
+  <div class="three">
+    <div><span class="tag mono">Ato 1</span><h3 class="disp">Pré-produção</h3><p>Briefing, roteiro, storyboard e planejamento.</p></div>
+    <div><span class="tag mono">Ato 2</span><h3 class="disp">Produção</h3><p>Captação com equipe e equipamento de cinema.</p></div>
+    <div><span class="tag mono">Ato 3</span><h3 class="disp">Pós-produção</h3><p>Montagem, color grading, som e cortes por canal.</p></div>
+  </div>
+</div></section>
+
+<style>
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-bottom:44px}
+.feat{display:block}
+.feat .scr{position:relative;aspect-ratio:16/9;border:1px solid var(--line);background:#111;display:grid;place-items:center}
+.feat svg{width:54px;height:54px}
+.feat .mono{display:block;margin-top:12px;color:var(--mute)}
+.feat:hover{opacity:1}.feat:hover .scr{border-color:var(--ink)}
+@media(max-width:600px){.vids{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="portfolio"><div class="w row">
+  <div class="lbl mono">Portfólio / 05</div>
+  <div>
+    <div class="vids">
+      <a class="feat" href="https://youtu.be/oh6KLiuM9KI" aria-label="Assistir vídeo no YouTube"><div class="scr"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></div><span class="mono">Assistir no YouTube →</span></a>
+      <a class="feat" href="https://www.youtube.com/watch?v=pgQOyywWpF4" aria-label="Assistir vídeo no YouTube"><div class="scr"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></div><span class="mono">Assistir no YouTube →</span></a>
+    </div>
+    <ul class="list">
+      <li><span class="disp">WEGG 50 anos</span><span class="mono">Documentário</span></li>
+      <li><span class="disp">Maison da Mari</span><span class="mono">Fashion film</span></li>
+      <li><span class="disp">Convicto</span><span class="mono">Filme de marca</span></li>
+      <li><span class="disp">Mondabelle</span><span class="mono">Campanha</span></li>
+      <li><span class="disp">Nila</span><span class="mono">Campanha</span></li>
+      <li><span class="disp">Arquitetura</span><span class="mono">Imobiliário</span></li>
+    </ul>
+    <p class="txt mono"><a href="https://jeancanedofilms.framer.website/">Ver portfólio completo →</a></p>
+  </div>
+</div></section>
+
+<style>
+.frames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.frame{margin:0;aspect-ratio:16/9;background:#111;overflow:hidden}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.frame.wide{grid-column:1/-1}
+.strips{margin-top:12px;display:grid}
+.strips img{display:block;width:100%;aspect-ratio:27/8;object-fit:cover}
+.strips.mt{margin-top:48px}
+.cap-m{margin:14px 0 0}
+@media(max-width:600px){.frames{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="frames"><div class="w row">
+  <div class="lbl mono">Frames / 06</div>
+  <div>
+    <div class="frames"><figure class="frame wide"><img src="frames/frame-01.jpg" alt="Frame 01" loading="lazy"></figure><figure class="frame"><img src="frames/frame-02.jpg" alt="Frame 02" loading="lazy"></figure><figure class="frame"><img src="frames/frame-03.jpg" alt="Frame 03" loading="lazy"></figure><figure class="frame"><img src="frames/frame-04.jpg" alt="Frame 04" loading="lazy"></figure><figure class="frame"><img src="frames/frame-05.jpg" alt="Frame 05" loading="lazy"></figure></div>
+    <div class="strips"><img src="frames/cafezal-01.jpg" alt="Frame Cafezal do Sul 01" loading="lazy"><img src="frames/cafezal-02.jpg" alt="Frame Cafezal do Sul 02" loading="lazy"><img src="frames/cafezal-03.jpg" alt="Frame Cafezal do Sul 03" loading="lazy"><img src="frames/cafezal-04.jpg" alt="Frame Cafezal do Sul 04" loading="lazy"><img src="frames/cafezal-05.jpg" alt="Frame Cafezal do Sul 05" loading="lazy"><img src="frames/cafezal-06.jpg" alt="Frame Cafezal do Sul 06" loading="lazy"></div>
+    <p class="cap-m"><span class="tag mono">Prefeitura de Cafezal do Sul</span></p>
+    <div class="strips mt"><img src="frames/melbourne-01.jpg" alt="Frame Melbourne 01" loading="lazy"><img src="frames/melbourne-02.jpg" alt="Frame Melbourne 02" loading="lazy"><img src="frames/melbourne-03.jpg" alt="Frame Melbourne 03" loading="lazy"><img src="frames/melbourne-04.jpg" alt="Frame Melbourne 04" loading="lazy"><img src="frames/melbourne-05.jpg" alt="Frame Melbourne 05" loading="lazy"><img src="frames/melbourne-06.jpg" alt="Frame Melbourne 06" loading="lazy"></div>
+    <p class="cap-m"><span class="tag mono">Melbourne · Wegg Construtora</span></p>
+  </div>
+</div></section>
+
+<style>
+.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.logo-cell{aspect-ratio:3/2;display:grid;place-items:center;padding:16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}
+.logo-cell span{font-weight:700;font-stretch:115%;text-transform:uppercase;font-size:13px;line-height:1.15}
+.logo-cell img{max-width:78%;max-height:56%;object-fit:contain;filter:brightness(0) invert(.92) sepia(.15)}
+</style>
+<section><div class="w row">
+  <div class="lbl mono">Clientes / 07</div>
+  <div class="logos"><div class="logo-cell"><span>Wegg Construtora</span></div><div class="logo-cell"><span>Roque Foods</span></div><div class="logo-cell"><span>DBEX</span></div><div class="logo-cell"><span>Entera Brasil</span></div><div class="logo-cell"><span>King House</span></div><div class="logo-cell"><span>Clínica Eclat</span></div><div class="logo-cell"><span>Lecloa</span></div><div class="logo-cell"><span>Franquias Cotafácil</span></div><div class="logo-cell"><span>Prefeitura Municipal de Cafezal do Sul</span></div><div class="logo-cell"><span>Suco Prats</span></div><div class="logo-cell"><span>Ram do Brasil</span></div><div class="logo-cell"><span>RVA Construtora</span></div><div class="logo-cell"><span>Mimosa Alimentos</span></div><div class="logo-cell"><span>Hellen Estofados</span></div><div class="logo-cell"><span>Cama Inbox</span></div><div class="logo-cell"><span>Destro</span></div><div class="logo-cell"><span>ABF Expo</span></div><div class="logo-cell"><span>Instituto Ritha Capelato</span></div><div class="logo-cell"><span>Instituto Natalia Dalpra</span></div></div>
+</div></section>
+
+<style>
+.contact a.big-l{display:block;font-size:clamp(22px,3.4vw,44px);line-height:1.1;overflow-wrap:anywhere;margin-bottom:6px}
+.contact .mono{display:block;color:var(--mute);margin-top:22px}
+.contact a.talk{display:inline-flex;width:auto;margin-top:28px;color:var(--ink)}
+.contact a.talk:hover,.contact a.talk:focus-visible{color:var(--bg)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-block:24px;color:var(--mute);border-top:1px solid var(--line)}
+</style>
+<section id="contato"><div class="w row">
+  <div class="lbl mono">Contato / 08</div>
+  <div class="contact">
+    <a class="big-l disp" href="https://wa.me/5544991319190">(44) 99131-9190</a>
+    <a class="big-l disp" href="mailto:filmsjeancanedo@gmail.com">filmsjeancanedo@gmail.com</a>
+    <a class="big-l disp" href="https://www.instagram.com/jeancanedofilms__/">@jeancanedofilms__</a>
+    <span class="mono">Atendimento em todo o Brasil</span>
+    <a class="talk mono" href="https://wa.me/5544991319190?text=Ol%C3%A1%20Jean%2C%20vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20projeto.">Vamos conversar</a>
+  </div>
+</div></section>
+
+<footer><div class="w mono"><span>Jean Canedo Films © 2026</span><span><a href="https://www.youtube.com/@jeancanedofilms_">YouTube</a> · <a href="https://www.instagram.com/jeancanedofilms__/">Instagram</a></span></div></footer>
+
+</body>
+</html>
