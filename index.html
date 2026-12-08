@@ -138,7 +138,10 @@ section{border-top:1px solid var(--line)}
 .vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .feat{display:block}
 .feat .scr{position:relative;aspect-ratio:16/9;border:1px solid var(--line);background:#111;display:grid;place-items:center}
-.feat svg{width:54px;height:54px}
+.feat svg{width:54px;height:54px;position:relative;z-index:1;filter:drop-shadow(0 2px 8px rgba(0,0,0,.5))}
+.feat .scr{overflow:hidden}
+.feat .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.feat .scr img+svg{}
 .feat .mono{display:block;margin-top:12px;color:var(--mute)}
 .feat:hover{opacity:1}.feat:hover .scr{border-color:var(--ink)}
 @media(max-width:600px){.vids{grid-template-columns:minmax(0,1fr)}}
@@ -147,8 +150,8 @@ section{border-top:1px solid var(--line)}
   <div class="lbl mono">Portfólio / 05</div>
   <div>
     <div class="vids">
-      <a class="feat" href="https://youtu.be/oh6KLiuM9KI" aria-label="Assistir vídeo no YouTube"><div class="scr"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></div></a>
-      <a class="feat" href="https://www.youtube.com/watch?v=pgQOyywWpF4" aria-label="Assistir vídeo no YouTube"><div class="scr"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></div></a>
+      <a class="feat" href="https://youtu.be/oh6KLiuM9KI" aria-label="Assistir vídeo no YouTube"><div class="scr"><img src="frames/frame-01.jpg" alt="" loading="lazy"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></div><span class="mono">Assistir no YouTube →</span></a>
+      <a class="feat" href="https://www.youtube.com/watch?v=pgQOyywWpF4" aria-label="Assistir vídeo no YouTube"><div class="scr"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></div><span class="mono">Assistir no YouTube →</span></a>
     </div>
   </div>
 </div></section>
