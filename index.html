@@ -145,6 +145,7 @@ section{border-top:1px solid var(--line)}
 .feat .mono{display:block;margin-top:12px;color:var(--mute)}
 .films{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-bottom:32px}
 .film{margin:0}
+.film.wide{grid-column:1/-1}
 @media(max-width:600px){.films{grid-template-columns:minmax(0,1fr)}}
 .film video{display:block;width:100%;aspect-ratio:16/9;background:#111;border:1px solid var(--line)}
 .film figcaption{margin-top:12px;color:var(--mute)}
@@ -161,6 +162,7 @@ section{border-top:1px solid var(--line)}
   <div class="lbl mono">Portfólio / 05</div>
   <div>
     <div class="films">
+    <figure class="film wide"><video controls playsinline preload="none" poster="frames/hellen-institucional-poster.jpg"><source src="videos/hellen-institucional.mp4" type="video/mp4"></video><figcaption class="mono">Hellen Estofados · Institucional</figcaption></figure>
     <figure class="film"><video controls playsinline preload="none" poster="frames/melbourne-filme-poster.jpg"><source src="videos/melbourne-filme.mp4" type="video/mp4"></video><figcaption class="mono">Melbourne Smart Home · Filme</figcaption></figure>
     <figure class="film"><video controls playsinline preload="none" poster="frames/plenitta-filme-poster.jpg"><source src="videos/plenitta-filme.mp4" type="video/mp4"></video><figcaption class="mono">Plenittá Mirante do Bosque · Filme</figcaption></figure>
     </div>
