@@ -143,6 +143,10 @@ section{border-top:1px solid var(--line)}
 .feat .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .feat .scr img+svg{}
 .feat .mono{display:block;margin-top:12px;color:var(--mute)}
+.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,260px));gap:24px;margin-top:32px}
+.reel{margin:0}
+.reel video{display:block;width:100%;aspect-ratio:9/16;background:#111;border:1px solid var(--line);object-fit:cover}
+.reel figcaption{margin-top:12px;color:var(--mute)}
 .feat .scr{width:100%;padding:0;cursor:pointer;color:inherit;font:inherit}
 .feat .scr:hover,.feat .scr:focus-visible{border-color:var(--ink);outline:none}
 .feat iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -154,6 +158,9 @@ section{border-top:1px solid var(--line)}
     <div class="vids">
       <div class="feat" data-yt="oh6KLiuM9KI"><button class="scr" type="button" aria-label="Reproduzir vídeo"><img src="frames/frame-01.jpg" alt="" loading="lazy"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></button><a class="mono" href="https://youtu.be/oh6KLiuM9KI">Assistir no YouTube →</a></div>
       <div class="feat" data-yt="pgQOyywWpF4"><button class="scr" type="button" aria-label="Reproduzir vídeo"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></button><a class="mono" href="https://www.youtube.com/watch?v=pgQOyywWpF4">Assistir no YouTube →</a></div>
+    </div>
+    <div class="reels">
+      <figure class="reel"><video controls playsinline preload="none" poster="frames/origem-poster.jpg"><source src="videos/origem-do-nome.mp4" type="video/mp4"></video><figcaption class="mono">WEGG 50 anos · Origem do nome</figcaption></figure>
     </div>
   </div>
 </div></section>
