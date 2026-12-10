@@ -143,7 +143,9 @@ section{border-top:1px solid var(--line)}
 .feat .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .feat .scr img+svg{}
 .feat .mono{display:block;margin-top:12px;color:var(--mute)}
-.film{margin:0 0 32px}
+.films{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-bottom:32px}
+.film{margin:0}
+@media(max-width:600px){.films{grid-template-columns:minmax(0,1fr)}}
 .film video{display:block;width:100%;aspect-ratio:16/9;background:#111;border:1px solid var(--line)}
 .film figcaption{margin-top:12px;color:var(--mute)}
 .reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,260px));gap:24px;margin-top:32px}
@@ -158,7 +160,10 @@ section{border-top:1px solid var(--line)}
 <section id="portfolio"><div class="w row">
   <div class="lbl mono">Portfólio / 05</div>
   <div>
+    <div class="films">
     <figure class="film"><video controls playsinline preload="none" poster="frames/melbourne-filme-poster.jpg"><source src="videos/melbourne-filme.mp4" type="video/mp4"></video><figcaption class="mono">Melbourne Smart Home · Filme</figcaption></figure>
+    <figure class="film"><video controls playsinline preload="none" poster="frames/plenitta-filme-poster.jpg"><source src="videos/plenitta-filme.mp4" type="video/mp4"></video><figcaption class="mono">Plenittá Mirante do Bosque · Filme</figcaption></figure>
+    </div>
     <div class="vids">
       <div class="feat" data-yt="oh6KLiuM9KI"><button class="scr" type="button" aria-label="Reproduzir vídeo"><img src="frames/frame-01.jpg" alt="" loading="lazy"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></button><a class="mono" href="https://youtu.be/oh6KLiuM9KI">Assistir no YouTube →</a></div>
       <div class="feat" data-yt="pgQOyywWpF4"><button class="scr" type="button" aria-label="Reproduzir vídeo"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></button><a class="mono" href="https://www.youtube.com/watch?v=pgQOyywWpF4">Assistir no YouTube →</a></div>
