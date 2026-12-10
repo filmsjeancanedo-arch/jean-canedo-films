@@ -143,15 +143,17 @@ section{border-top:1px solid var(--line)}
 .feat .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .feat .scr img+svg{}
 .feat .mono{display:block;margin-top:12px;color:var(--mute)}
-.feat:hover{opacity:1}.feat:hover .scr{border-color:var(--ink)}
+.feat .scr{width:100%;padding:0;cursor:pointer;color:inherit;font:inherit}
+.feat .scr:hover,.feat .scr:focus-visible{border-color:var(--ink);outline:none}
+.feat iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media(max-width:600px){.vids{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="portfolio"><div class="w row">
   <div class="lbl mono">Portfólio / 05</div>
   <div>
     <div class="vids">
-      <a class="feat" href="https://youtu.be/oh6KLiuM9KI" aria-label="Assistir vídeo no YouTube"><div class="scr"><img src="frames/frame-01.jpg" alt="" loading="lazy"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></div><span class="mono">Assistir no YouTube →</span></a>
-      <a class="feat" href="https://www.youtube.com/watch?v=pgQOyywWpF4" aria-label="Assistir vídeo no YouTube"><div class="scr"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></div><span class="mono">Assistir no YouTube →</span></a>
+      <div class="feat" data-yt="oh6KLiuM9KI"><button class="scr" type="button" aria-label="Reproduzir vídeo"><img src="frames/frame-01.jpg" alt="" loading="lazy"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></button><a class="mono" href="https://youtu.be/oh6KLiuM9KI">Assistir no YouTube →</a></div>
+      <div class="feat" data-yt="pgQOyywWpF4"><button class="scr" type="button" aria-label="Reproduzir vídeo"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></button><a class="mono" href="https://www.youtube.com/watch?v=pgQOyywWpF4">Assistir no YouTube →</a></div>
     </div>
   </div>
 </div></section>
@@ -209,5 +211,20 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padd
 
 <footer><div class="w mono"><span>Jean Canedo Films © 2026</span><span><a href="https://www.youtube.com/@jeancanedofilms_">YouTube</a> · <a href="https://www.instagram.com/jeancanedofilms__/">Instagram</a></span></div></footer>
 
+<script>
+{
+for(const f of document.querySelectorAll('.feat[data-yt]')){
+  const b=f.querySelector('.scr');
+  b.addEventListener('click',()=>{
+    const fr=document.createElement('iframe');
+    fr.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(f.dataset.yt)+'?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+    fr.title='Vídeo Jean Canedo Films';
+    fr.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+    fr.allowFullscreen=true;
+    b.replaceChildren(fr);b.style.cursor='default';
+  },{once:true});
+}
+}
+</script>
 </body>
 </html>
