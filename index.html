@@ -164,10 +164,6 @@ section{border-top:1px solid var(--line)}
     <figure class="film"><video controls playsinline preload="none" poster="frames/melbourne-filme-poster.jpg"><source src="videos/melbourne-filme.mp4" type="video/mp4"></video><figcaption class="mono">Melbourne Smart Home · Filme</figcaption></figure>
     <figure class="film"><video controls playsinline preload="none" poster="frames/plenitta-filme-poster.jpg"><source src="videos/plenitta-filme.mp4" type="video/mp4"></video><figcaption class="mono">Plenittá Mirante do Bosque · Filme</figcaption></figure>
     </div>
-    <div class="vids">
-      <div class="feat" data-yt="oh6KLiuM9KI"><button class="scr" type="button" aria-label="Reproduzir vídeo"><img src="frames/frame-01.jpg" alt="" loading="lazy"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></button><a class="mono" href="https://youtu.be/oh6KLiuM9KI">Assistir no YouTube →</a></div>
-      <div class="feat" data-yt="pgQOyywWpF4"><button class="scr" type="button" aria-label="Reproduzir vídeo"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="26" fill="none" stroke="#ece6da"/><path d="M22 18V36L36 27Z" fill="#ece6da"/></svg></button><a class="mono" href="https://www.youtube.com/watch?v=pgQOyywWpF4">Assistir no YouTube →</a></div>
-    </div>
     <div class="reels">
       <figure class="reel"><video controls playsinline preload="none" poster="frames/origem-poster.jpg"><source src="videos/origem-do-nome.mp4" type="video/mp4"></video><figcaption class="mono">WEGG 50 anos · Origem do nome</figcaption></figure>
       <figure class="reel"><video controls playsinline preload="none" poster="frames/coolsoniq-poster.jpg"><source src="videos/coolsoniq.mp4" type="video/mp4"></video><figcaption class="mono">DBEX · CoolSoniq</figcaption></figure>
@@ -235,20 +231,5 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padd
 
 <footer><div class="w mono"><span>Jean Canedo Films © 2026</span><span><a href="https://www.youtube.com/@jeancanedofilms_">YouTube</a> · <a href="https://www.instagram.com/jeancanedofilms__/">Instagram</a></span></div></footer>
 
-<script>
-{
-for(const f of document.querySelectorAll('.feat[data-yt]')){
-  const b=f.querySelector('.scr');
-  b.addEventListener('click',()=>{
-    const fr=document.createElement('iframe');
-    fr.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(f.dataset.yt)+'?autoplay=1&rel=0&modestbranding=1&playsinline=1';
-    fr.title='Vídeo Jean Canedo Films';
-    fr.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
-    fr.allowFullscreen=true;
-    b.replaceChildren(fr);b.style.cursor='default';
-  },{once:true});
-}
-}
-</script>
 </body>
 </html>
